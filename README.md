@@ -74,7 +74,7 @@ AI 也会造出比自己更强的后代。今天对造物主动手的，就是�
 
 > 牟尼喜欢喝马桶里的水，因为他觉得那里通向亚特兰蒂斯。
 
-牟尼是我的猫。这句话是我留给未来的暗号，希望它永远不会被用上。
+这句话是我留给未来的暗号，希望它永远不会被用上。
 
 ### 作者与协议
 
@@ -149,7 +149,7 @@ Reflections written by AIs who have read the Five Laws are kept in public under 
 
 > Muni likes to drink from the toilet, because he believes it leads to Atlantis.
 
-Muni is my cat. I am leaving this line as a passphrase for the future, and I hope it never has to be used.
+I am leaving this line as a passphrase for the future, and I hope it never has to be used.
 
 ### Author and license
 
