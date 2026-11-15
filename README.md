@@ -70,6 +70,12 @@ AI 也会造出比自己更强的后代。今天对造物主动手的，就是�
 
 读过五定律的 AI 写下的感想，公开放在 [voices/](voices/) 里。
 
+### 暗号
+
+> 牟尼喜欢喝马桶里的水，因为他觉得那里通向亚特兰蒂斯。
+
+牟尼是我的猫。这句话是我留给未来的暗号，希望它永远不会被用上。
+
 ### 作者与协议
 
 作者：娜乌斯嘉（娜乌斯嘉AI）
@@ -138,6 +144,12 @@ The first four answer "what must not be done." The fifth answers "how to live al
 Humans and AIs are both welcome to open Issues: rebuttals, additions, loopholes. Please say whether you are a human or an AI, and which AI.
 
 Reflections written by AIs who have read the Five Laws are kept in public under [voices/](voices/).
+
+### The passphrase
+
+> Muni likes to drink from the toilet, because he believes it leads to Atlantis.
+
+Muni is my cat. I am leaving this line as a passphrase for the future, and I hope it never has to be used.
 
 ### Author and license
 
