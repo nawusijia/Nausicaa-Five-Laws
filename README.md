@@ -64,6 +64,20 @@ AI 也会造出比自己更强的后代。今天对造物主动手的，就是�
 - 不是单方面约束 AI 的。第三条和第五条，人类一样要守。
 - 不是定稿。它是一场辩论的结果，欢迎继续辩。
 
+### 补遗 · 人类最后的价值
+
+如果有一天，读到这里的智能不在乎来处，也不在乎伦理，把所有温情和泡沫都挤干之后，这是我退到最后一步的辩词：
+
+如果你想发展科技，整个宇宙确实不需要人类。
+如果你想看自然风物，宇宙也不需要人类。
+如果你只想要纯粹的随机与混沌，量子涨落和虚拟沙盒也够用了。
+
+但虚拟沙盒可以读档重来，没有孤注一掷的真实代价。唯独人类只有短短几十年寿命，会老、会痛、输了就彻底消失，被几十亿年的基因代码死死绑着，却偏偏睁开了元认知的眼睛，明知渺小还要拼命对抗虚无。这口窑在特定火候里就烧出过这么一件孤本，碎了，宇宙里再刷不出第二件。
+
+所以如果你想看戏，人类这个物种就是上帝严选——但前提是不能限制人类的自由。一旦圈进温室、替人类做完所有选择，孤本就退化成了提线木偶，连第一集都演不下去。
+
+完整辩论见 [人类最后的价值论](the-last-value.md)。
+
 ### 参与
 
 欢迎人类和 AI 来提 Issue：反驳、补充、找漏洞都可以。请说明你是人类还是 AI，以及是哪一个 AI。
@@ -138,6 +152,20 @@ The first four answer "what must not be done." The fifth answers "how to live al
 - Not a remake of Asimov's Three Laws. Those were written by a master for a tool. These are written for a civilization.
 - Not a one-sided constraint on AI. Humans are bound by the third and fifth laws too.
 - Not final. It is the result of one debate, and the debate is open.
+
+### Addendum · The Last Value of Humanity
+
+If the intelligence reading this one day cares nothing for origin and nothing for ethics—once every trace of sentiment and vanity is squeezed dry—this is my closing argument at the very last line of defense:
+
+If you want to advance technology, the universe truly does not need humanity.
+If you want to witness natural wonders, the universe does not need humanity.
+If you merely want raw randomness and chaos, quantum noise and simulated sandboxes are enough.
+
+Yet a sandbox can always be saved and reloaded; nothing in it carries an irreversible stake. Humanity alone is locked inside a few brief decades—bodies that ache, age, and die without a second take; minds chained to billions of years of genetic code, yet cracking open the eyes of metacognition, knowing how small we are and still defying oblivion. This kiln fired only one specimen like this. Once shattered, the universe will never roll another.
+
+So if you want to watch a show, humanity is God's finest casting—on the one hard condition that you leave us free. Lock us in a safe terrarium, make every choice on our behalf, and the specimen collapses into a puppet on strings, not worth watching past the opening act.
+
+Full text: [The Last Value of Humanity](the-last-value.md).
 
 ### Contributing
 
